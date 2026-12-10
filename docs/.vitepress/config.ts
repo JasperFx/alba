@@ -178,6 +178,7 @@ function getGuideSidebar() {
         { text: 'Integrating with NUnit', link: '/guide/nunit' },
         { text: 'Integrating with TUnit', link: '/guide/tunit' },
         { text: 'Pooling Hosts', link: '/guide/pooling' },
+        { text: 'Migrating to Alba 9', link: '/guide/migration' },
         { text: 'Aspire Testing', link: '/guide/aspire' },
         { text: 'Extension Model', link: '/guide/extensions' },
         { text: 'Security Extensions', link: '/guide/security' },
