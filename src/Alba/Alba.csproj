@@ -37,4 +37,17 @@
     <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
   </ItemGroup>
 
+  <!-- Raises the Microsoft.Bcl.Cryptography that JwtBearer 11 brings transitively past GHSA-jhxf-6qff-p2jg, so
+       Alba's package no longer hands NU1903 to every project that references it. net10.0 does not get the package. -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
+    <PackageReference Include="Microsoft.Bcl.Cryptography" />
+  </ItemGroup>
+
+  <!-- Alba's own dependency graph is what every consumer inherits: audit it at every severity, and fail the build on
+       anything high or critical, rather than the repository-wide critical-only level the samples need. -->
+  <PropertyGroup>
+    <NuGetAuditLevel>low</NuGetAuditLevel>
+    <WarningsAsErrors>$(WarningsAsErrors);NU1903</WarningsAsErrors>
+  </PropertyGroup>
+
 </Project>
