@@ -36,6 +36,10 @@
   <!-- ASP.NET Core packages ship per runtime major, so they follow the target framework -->
   <ItemGroup Condition="'$(TargetFramework)' == 'net11.0'">
     <PackageVersion Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="11.0.0" />
+    <!-- JwtBearer 11 -> Microsoft.IdentityModel.* 8.19.2 brings Microsoft.Bcl.Cryptography 10.0.2, which has a high
+         severity advisory (GHSA-jhxf-6qff-p2jg, patched in 10.0.16 and 11.0.1). No IdentityModel release raises it
+         yet (8.25.0 still asks for 10.0.2), so Alba references the patched version directly. -->
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="11.0.0" />
     <PackageVersion Include="Microsoft.AspNetCore.Mvc.Testing" Version="11.0.0" />
   </ItemGroup>
