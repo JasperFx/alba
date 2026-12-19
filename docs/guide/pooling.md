@@ -8,6 +8,11 @@ Sharing one `AlbaHost` is fine for a small test suite, but large suites with tes
 the same time. `AlbaHostPool` solves that problem by running several hosts of the application and lends each one to a single test at a time. Tests
 run in parallel, each one has a host to itself, and every host is reset before the next test rents it.
 
+::: tip
+For a worked example of a pool in a Wolverine and Marten application, with a database schema per host, see
+the HTTP page of [Testing a Critter Stack Application](https://jasperfx.net/tutorials/testing/http-with-alba#a-pool-of-hosts) on jasperfx.net.
+:::
+
 ## Creating a pool
 
 The pool calls a factory each time it needs a host. The factory gets the host's `AlbaHostSlot`, whose `Index` runs
