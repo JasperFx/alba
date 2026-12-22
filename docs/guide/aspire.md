@@ -13,6 +13,9 @@ their connection strings flow into the `AlbaHost` configuration.
 The samples on this page come from the `src/AspireSamples` project in the Alba repository. They use xUnit 4, Postgres and
 RabbitMQ, and they need Docker to run.
 
+For a whole Critter Stack system on Aspire, see the tutorial [The Critter Stack on .NET Aspire](https://jasperfx.net/tutorials/aspire/)
+on jasperfx.net. Its [testing page](https://jasperfx.net/tutorials/aspire/testing) uses Alba this way.
+
 ## The AppHost
 
 This is an ordinary AppHost for an API that depends on a Postgres database and a RabbitMQ broker:
