@@ -87,6 +87,7 @@ export default defineConfig({
 
         nav: [
             { text: 'Docs', link: '/guide/gettingstarted' },
+            { text: 'Support Plans', link: 'https://jasperfx.net/support-plans/' },
             { text: 'Discord | Join Chat', link: 'https://discord.gg/WMxrvegf8H' }
         ],
 
