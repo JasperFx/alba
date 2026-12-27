@@ -316,4 +316,4 @@ for the full documentation.
 
 ### Is Alba free?
 
-Yes. Alba is licensed under Apache 2.0. [JasperFx Software](https://jasperfx.net) offers paid support and consulting.
+Yes. Alba is licensed under Apache 2.0. [JasperFx Software](https://jasperfx.net) offers [paid support plans](https://jasperfx.net/support-plans/) and consulting.
